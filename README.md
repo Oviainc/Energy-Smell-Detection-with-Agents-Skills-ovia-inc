@@ -1,3 +1,31 @@
+# Ovia Inc — Energy Smell Detection with Agent Skills (fork of SMART-Dal/Energy-Smell-Detection-with-Agents-Skills)
+
+<img src="docs/overview.png" alt="Ovia Inc — overview diagram from the upstream project assets, showing the Dr. Greens skill resources, the agent's four steps, and the verification services" width="100%"/>
+
+> **Ovia Inc fork.** We maintain this fork of [SMART-Dal/Energy-Smell-Detection-with-Agents-Skills](https://github.com/SMART-Dal/Energy-Smell-Detection-with-Agents-Skills), the home of Dr. Greens, an agent skill that finds and repairs energy smells in Python code. OVIA additions are documentation only: this header (reference note, OVIA section, Story, French and Spanish editions). Upstream code and content are unchanged from the fork point, except where a later commit says so. All credit belongs to the SMART-Dal lab and the paper's authors. Licence: Apache-2.0 (see LICENSE in this repository).
+
+## What this is
+
+Dr. Greens is an agent skill: a folder copied into a project, which the coding agent loads when asked to look for energy waste. An energy smell is code that does more work than its task requires. The skill reads the code, finds the smells, writes a repair for each one, and then has every repair checked for identical behaviour and measured for energy on the local machine (Linux with Intel RAPL counters) before the developer chooses which measured repairs to apply. It never edits the code on its own. The repository accompanies the paper "Ctrl+Shift+Left: Detecting and Refactoring Energy Smells using Agent Skills" by Mohammadjavad Mehditabar, Saurabhsingh Rajput and Tushar Sharma of Dalhousie University, and ships three skills covering detection, repair and verification.
+
+## OVIA Inc Studio Lab
+
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+
+We hold this fork on the skills shelf. It presses on two of our standing interests at once: the agent skill as a format (a folder, loaded on demand, that carries a whole working method), and measurement as a discipline (a repair is only a repair when behaviour is proven identical and the energy saving is measured, not asserted). That proof habit is the same one our checker work runs on. The fit runs across our fields: AI agents (skills as the unit of capability), context engineering (what a skill folder has to carry so an agent applies it well), and BI and data work (energy as a measurable property of a codebase, reported rather than guessed).
+
+## Story
+
+The project comes out of the SMART-Dal software analytics lab at Dalhousie University, where energy consumption is treated as a code quality problem with a catalogue, like a smell in the classic refactoring sense, except the cost is measured in joules. The move worth studying is the pairing: detection alone would be a report nobody acts on, so every finding arrives with a repair, a behavioural equivalence check and a number. We forked it for the collection as a research artefact and a format reference. What we evaluate: the smell catalogue's coverage on real Python codebases, the verification loop's strictness, and how the three-skill split behaves in the hands of an agent working without supervision.
+
+## Français
+
+Nous maintenons ce fork de [SMART-Dal/Energy-Smell-Detection-with-Agents-Skills](https://github.com/SMART-Dal/Energy-Smell-Detection-with-Agents-Skills), le dépôt de Dr. Greens, une compétence d'agent qui repère et répare les odeurs d'énergie dans le code Python: du code qui fait plus de travail que sa tâche ne l'exige. Chaque réparation est vérifiée pour un comportement identique et mesurée en énergie avant application. Nos ajouts sont documentaires seulement; le code amont est inchangé depuis le point de fork. OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines. Nous le gardons sur l'étagère des compétences, pour le format même de la compétence d'agent et pour sa discipline de mesure. Licence: Apache-2.0; tout le crédit revient au laboratoire SMART-Dal et aux auteurs de l'article.
+
+## Español
+
+Mantenemos este fork de [SMART-Dal/Energy-Smell-Detection-with-Agents-Skills](https://github.com/SMART-Dal/Energy-Smell-Detection-with-Agents-Skills), el repositorio de Dr. Greens, una habilidad de agente que detecta y repara olores de energía en código Python: código que hace más trabajo del que su tarea requiere. Cada reparación se verifica para un comportamiento idéntico y se mide en energía antes de aplicarse. Nuestras adiciones son solo documentales; el código original no cambia desde el punto de fork. OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier ámbito. Lo conservamos en la estantería de habilidades, por el formato mismo de la habilidad de agente y por su disciplina de medición. Licencia: Apache-2.0; todo el crédito es del laboratorio SMART-Dal y de los autores del artículo.
+
 # Dr. Greens
 
 **Find and repair energy smells in Python code with Claude Code.**
