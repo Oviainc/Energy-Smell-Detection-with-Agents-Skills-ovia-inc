@@ -10,7 +10,7 @@ Dr. Greens is an agent skill: a folder copied into a project, which the coding a
 
 ## OVIA Inc Studio Lab
 
-OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
 
 We hold this fork on the skills shelf. It presses on two of our standing interests at once: the agent skill as a format (a folder, loaded on demand, that carries a whole working method), and measurement as a discipline (a repair is only a repair when behaviour is proven identical and the energy saving is measured, not asserted). That proof habit is the same one our checker work runs on. The fit runs across our fields: AI agents (skills as the unit of capability), context engineering (what a skill folder has to carry so an agent applies it well), and BI and data work (energy as a measurable property of a codebase, reported rather than guessed).
 
